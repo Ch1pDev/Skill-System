@@ -10,7 +10,7 @@ export type HitboxData = {
 		Part0 : Part?,
 		C0 : CFrame,
 		C1 : CFrame,
-		AttachType : "Motor6D" | "Weld" | "WeldConstraint",
+		AttachType : "Motor6D" | "Weld",
 	},
 	Filter: {Model?},
 	DestroyTimer : number,
